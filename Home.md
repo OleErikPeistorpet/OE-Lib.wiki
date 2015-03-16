@@ -6,6 +6,6 @@ This is production code used in commercial software.
 
 Requires Visual Studio 2013 or GCC 4.7. Not tested with Clang.
 
-Depends on boost 1.56 headers, unless OETL_NO_BOOST is defined.
+Depends on boost 1.56 headers, unless OEL_NO_BOOST is defined.
 
 Distributed under the Boost Software License.
